@@ -6,6 +6,8 @@ import unittest
 from pathlib import Path
 
 from tools.validate_hc_architecture import (
+import utils.transport
+import utils.session
     validate_review_receipt,
     validate_state_family_profiles,
 )
